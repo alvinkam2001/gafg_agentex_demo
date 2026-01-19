@@ -39,13 +39,13 @@ schema_version: "v1"
 environments:
   dev:
     kubernetes:
-      namespace: "goldfinch-gafg-test"  # or use existing namespace
+      namespace: "agentex-gafg-test"
     auth:
       principal:
-        user_id: f5910ac0-b2be-47d5-8ae5-13fe9baedcc9
-        account_id: 693375ec7a95118f746762e6
+        user_id: <SGP_USER_ID>
+        account_id: <SGP_ACCOUNT_ID>
     helm_overrides:
-      replicaCount: 1  # Start with 1 replica for testing
+      replicaCount: 1
       resources:
         requests:
           cpu: "500m"
@@ -53,6 +53,4 @@ environments:
         limits:
           cpu: "1000m"
           memory: "2Gi"
-
-# sha256:bfe9d33f95326bab026e9dbdb29447d784431f8baedaf20b592b37f6e31d8
           

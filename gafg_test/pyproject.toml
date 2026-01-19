@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "gafg_test"
 version = "0.1.0"
-description = "A simple friendly advice-giving agent that provides basic conversational responses without external AI dependencies"
+description = "Global Atlantic Financial Advisor - AI-powered assistant for retirement planning and annuity product education"
 requires-python = ">=3.12"
 dependencies = [
     "agentex-sdk",
