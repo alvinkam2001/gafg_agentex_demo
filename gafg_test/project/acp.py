@@ -60,7 +60,7 @@ async_sgp_client = AsyncSGPClient(
 )
 
 # Model configuration
-MODEL = "bedrock/meta.llama3-1-70b-instruct-v1:0"
+MODEL = "bedrock/us.meta.llama3-1-70b-instruct-v1:0"
 
 # Agent configuration
 AGENT_NAME = "Global Atlantic Financial Advisor"
