@@ -171,7 +171,7 @@ services:
       - MONGODB_DATABASE_NAME=agentex
       - WATCHFILES_FORCE_POLLING=true
       - UV_HTTP_TIMEOUT=60s
-      - ALLOWED_ORIGINS=http://localhost:3000
+      - ALLOWED_ORIGINS=http://localhost:8082
     ports:
       - "5003:5003"
     volumes:
@@ -227,7 +227,7 @@ services:
       - HOSTNAME=0.0.0.0
       - NODE_TLS_REJECT_UNAUTHORIZED=0
     ports:
-      - "3000:3000"
+      - "8082:3000"
     networks:
       - agentex-network
     depends_on:
